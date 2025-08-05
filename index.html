@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Caluculator</title>
+    <style>
+        * {
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #444444;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        #calculator {
+            margin-top: 10px;
+            width: 90vw;
+            max-width: 300px;
+            border-radius: 20px;
+            background-color: #1e1e2f;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+            padding: 24px 0 20px 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        #display {
+            margin-bottom: 20px;
+            font-size: 2rem;
+            width: 85%;
+            padding: 10px;
+            color: #22223a;
+            background-color: #9e9b9b;
+            border: none;
+            outline: none;
+            text-align: right;
+            border-radius: 7px;
+        }
+
+        .cal-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            width: 90%;
+            gap: 10px;
+        }
+
+        .buttons {
+            height: 60px;
+            width: 70px;
+            border-radius: 5px;
+            box-shadow: none;
+            font-size: 1.5rem;
+            background-color: #2c2c3a;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+            margin: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background-color 0.3sec transform 0.45s cubic-bezier(0.4, 2.4, 0.4, 1);
+            transition-duration: 0.4s;
+        }
+
+        .buttons:active,
+        .buttons:focus {
+
+            outline: none;
+        }
+
+        .buttons:hover {
+            transform: scale(1.04);
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+        }
+    </style>
+</head>
+
+<body>
+    <div id="calculator">
+        <input type="text" id="display" readonly>
+        <div class="cal-buttons">
+            <button class="buttons" onclick="
+            currentDispaly='' 
+            document.querySelector('#display').value=currentDispaly;">c</button>
+
+            <button class="buttons" onclick="
+            currentDispaly=currentDispaly+'1' 
+            document.querySelector('#display').value=currentDispaly;">1</button>
+
+            <button class="buttons" onclick="
+            currentDispaly=currentDispaly+'2' 
+            document.querySelector('#display').value=currentDispaly;">2</button>
+
+            <button class="buttons" onclick="
+            currentDispaly=currentDispaly+'+' 
+            document.querySelector('#display').value=currentDispaly;">+</button>
+            <button class="buttons" onclick="
+            currentDispaly=currentDispaly+'3' 
+            document.querySelector('#display').value=currentDispaly;">3</button>
+
+            <button class="buttons" onclick="
+            currentDispaly=currentDispaly+'4' 
+            document.querySelector('#display').value=currentDispaly;">4</button>
+
+            <button class="buttons" onclick="
+            currentDispaly=currentDispaly+'-' 
+            document.querySelector('#display').value=currentDispaly;">-</button>
+
+            <button class="buttons" onclick="
+            currentDispaly=currentDispaly+'5' 
+            document.querySelector('#display').value=currentDispaly;">5</button>
+
+            <button class="buttons" onclick="
+            currentDispaly=currentDispaly+'6' 
+            document.querySelector('#display').value=currentDispaly;">6</button>
+
+            <button class="buttons" onclick="
+            currentDispaly=currentDispaly+'*' 
+            document.querySelector('#display').value=currentDispaly;">*</button>
+
+            <button class="buttons" onclick="
+            currentDispaly=currentDispaly+'7' 
+            document.querySelector('#display').value=currentDispaly;">7</button>
+
+            <button class="buttons" onclick="
+            currentDispaly=currentDispaly+'8' 
+            document.querySelector('#display').value=currentDispaly;">8</button>
+
+            <button class="buttons" onclick="
+            currentDispaly=currentDispaly+'/' 
+            document.querySelector('#display').value=currentDispaly;">/</button>
+
+            <button class="buttons" onclick="
+            currentDispaly = eval(currentDispaly)
+            document.querySelector('#display').value=currentDispaly;">=</button>
+
+            <button class="buttons" onclick="
+            currentDispaly=currentDispaly+'9' 
+            document.querySelector('#display').value=currentDispaly;">9</button>
+
+            <button class="buttons" onclick="
+            currentDispaly=currentDispaly+'0' 
+            document.querySelector('#display').value=currentDispaly;">0</button>
+
+            <button class="buttons" onclick="
+            currentDispaly=currentDispaly+'.' 
+            document.querySelector('#display').value=currentDispaly;">.</button>
+        </div>
+    </div>
+    <script>
+
+        let currentDispaly = '';
+        document.querySelector('#display').value = currentDispaly;
+
+    </script>
+</body>
+</html>
